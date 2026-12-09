@@ -1,0 +1,61 @@
+/* SITE — solo layout specifico della pagina. Usa esclusivamente i token del design system. */
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+.site-header{position:sticky;top:0;z-index:10}
+.brand{color:var(--bg);text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+.wrap{padding-bottom:48px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--accent);color:var(--ink);padding:8px 12px;border-radius:var(--r-s);z-index:20}
+
+/* Hero */
+.hero{display:grid;gap:var(--s-6);grid-template-columns:1.25fr .75fr;align-items:center;margin-top:0;padding-top:var(--s-3)}
+.hero h1{margin:16px 0 0}
+.hero .lead{font-size:18px;max-width:52ch}
+.hero .row{margin-top:var(--s-4)}
+.hero .portrait{max-width:340px;justify-self:center;width:100%}
+.facts{display:flex;flex-wrap:wrap;gap:var(--s-1) var(--s-3);margin-top:var(--s-3)}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero .portrait{order:-1;max-width:220px;justify-self:start}}
+
+/* Intestazioni di sezione */
+.sec-head{margin-bottom:var(--s-3)}
+.sec-head .eyebrow{display:block;margin-bottom:8px}
+
+/* Card servizi */
+.card h3{margin:10px 0 8px}
+.card p{margin:0}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
+.card ul li{margin-bottom:4px}
+
+/* About */
+.about{display:grid;gap:var(--s-6);grid-template-columns:1fr 1fr}
+.about p{margin:0 0 16px;max-width:62ch}
+.about p:last-child{margin-bottom:0}
+.quote{border-left:3px solid var(--accent);padding-left:var(--s-2);color:var(--muted);margin:var(--s-3) 0 0}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:var(--s-3)}}
+
+/* Timeline */
+.tl h3{font-size:17px;font-weight:600;margin:2px 0 0}
+.tl p{margin:6px 0 0;color:var(--muted);max-width:72ch}
+.tl .where{color:var(--ink)}
+.tl li.minor{margin-bottom:14px}
+.tl li.minor h3{font-weight:500;font-size:15px}
+.tl li.minor::before{background:var(--line);width:10px;height:10px;left:-26px;top:8px}
+.exp-more{margin-top:var(--s-3)}
+details summary{cursor:pointer;font-weight:500;padding:8px 0}
+details summary:focus-visible{outline:3px solid var(--nav);outline-offset:2px;border-radius:var(--r-s)}
+
+/* Competenze */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.col2{display:grid;gap:var(--s-2);grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.col2{grid-template-columns:1fr}}
+.cert li,.pub li{margin-bottom:8px}
+.cert,.pub{margin:12px 0 0;padding-left:18px}
+
+/* Contatti */
+.cta{margin-top:0}
+.cta .row{gap:12px}
+.cta .btn.ghost{color:var(--bg);border-color:var(--bg)}
+.cta .btn.ghost:hover{background:color-mix(in srgb,var(--bg) 12%,transparent);border-color:var(--bg)}
+.cta .btn:focus-visible{outline-color:var(--bg)}
+.cta p{margin:8px 0 0;color:color-mix(in srgb,var(--bg) 78%,var(--nav));max-width:48ch}
+.site-footer a{color:var(--bg)}
