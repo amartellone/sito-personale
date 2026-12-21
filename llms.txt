@@ -1,6 +1,6 @@
 # Alessandro Martellone
 
-> IT Architect - Project Manager. Guida la Business Unit Development & Platforms di Storm Reply e aiuta gli istituti finanziari a reinventare la customer experience con contact center, AI e piattaforme cloud-native.
+> Dall'idea al prodotto. Fino in fondo. Guido la Business Unit Development & Platforms di Storm Reply: aiutiamo banche e società finanziarie a migliorare il rapporto con i clienti con contact center, AI e cloud.
 
 ## Esperienza
 
@@ -12,5 +12,5 @@
 
 ## Link
 
-- [Sito](https://www.alessandromartellone.it/): profilo completo, competenze, certificazioni e contatti
+- [Sito](https://www.alessandromartellone.it/): percorso, progetti, certificazioni e contatti
 - [LinkedIn](https://www.linkedin.com/in/alessandromartellone)
