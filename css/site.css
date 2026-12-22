@@ -29,6 +29,8 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .about p{margin:0 0 var(--s-2);max-width:var(--w-text)}
 .about p:first-child:first-letter{}
 .quote{font-style:italic;border-left:4px solid var(--accent);padding-left:var(--s-3);margin:var(--s-3) 0 0 !important}
+.quote .cite{display:block;font-style:normal;font-size:.85em;color:var(--muted);margin-top:var(--s-1)}
+.quote-note{font-weight:700;color:var(--ink);margin:var(--s-2) 0 0 !important}
 @media(max-width:860px){.about{grid-template-columns:1fr;gap:var(--s-3)}}
 
 /* Aree di competenza */
