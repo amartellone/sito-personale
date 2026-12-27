@@ -8,6 +8,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 /* Hero */
 .hero{display:grid;gap:var(--s-6);grid-template-columns:1.35fr .65fr;align-items:end;margin-top:0;padding-top:var(--s-9)}
 .hero h1{margin:var(--s-3) 0 0}
+.hero .lead{margin-top:var(--s-4)}
 .hero .row{margin-top:var(--s-4)}
 .portrait{position:relative;justify-self:end;width:100%;max-width:380px}
 .portrait::before{content:"";position:absolute;inset:auto -18px -18px 28px;top:28px;border-radius:var(--r-l);
@@ -17,7 +18,18 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .portrait .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,color-mix(in srgb,var(--accent-2) 22%,transparent),transparent 55%);mix-blend-mode:soft-light}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;padding-top:var(--s-6)}
-  .portrait{order:-1;justify-self:start;max-width:240px}
+  .portrait{justify-self:start;max-width:240px}
+}
+/* Telefono: menu su una riga scorrevole, titolo che resta su due righe */
+@media(max-width:640px){
+  .hero{padding-top:var(--s-4)}
+  .hero h1{font-size:clamp(34px,11vw,64px)}
+  .hero .eyebrow{font-size:11px;letter-spacing:.05em}
+  .site-header .in{padding-bottom:8px;gap:4px 24px}
+  .site-header nav{flex-wrap:nowrap;width:100%;overflow-x:auto;scrollbar-width:none;padding-right:32px;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
+  .site-header nav::-webkit-scrollbar{display:none}
+  .site-header nav a{white-space:nowrap;flex:none}
 }
 
 /* Intestazioni di sezione */
